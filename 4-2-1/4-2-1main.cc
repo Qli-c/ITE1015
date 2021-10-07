@@ -21,8 +21,11 @@ int main()
 	}
 	for(int j=0; j<n; j++)
 	{
-		cout << "Name:" << arr[j].name << ", Age:" << arr[j].age << endl;
+		cout << "Name:" << arr[j].name << ", Age:" << arr[j].age << endl;	
 	}
+
+	delete[] arr;
+
 }
 
 
