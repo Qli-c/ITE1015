@@ -18,7 +18,22 @@ typedef enum EFighterStatus FighterStatus;
 
 class MinimalFighter
 {
-    // Implement here
+	private:
+		int mHp, mPower;
+		FighterStatus mStatus;
+	public:
+		MinimalFighter()
+		{ mHp=0; mPower=0; mStatus=Invalid;}
+		MinimalFighter(int _hp, int _power)
+		{ setHp(_hp); mPower=_power; mStatus=Alive;}
+
+		int hp();
+		int power();
+		FighterStatus status();
+		void setHp(int _hp);
+		void hit(MinimalFighter *_enemy);
+		void attack(MinimalFighter *_enemy);
+		void fight(MinimalFighter *_enemy);
 };
 
 #endif
