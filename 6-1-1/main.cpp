@@ -5,7 +5,7 @@ using namespace std;
 int main()
 {
 	int a,b,c,d;
-	char e;
+	char e = 'a';
 	while(e!='Q')
 	{
 		cout << "shape?" << endl;
