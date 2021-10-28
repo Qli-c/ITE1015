@@ -1,9 +1,8 @@
-#include <vector>
 class SortedArray
 {
 	public:
-		/*SortedArray();
-		~SortedArray();*/
+		SortedArray();
+		~SortedArray();
 
 		void AddNumber(int num);
 

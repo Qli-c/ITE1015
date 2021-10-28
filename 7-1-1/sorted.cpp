@@ -5,6 +5,12 @@
 
 using namespace std;
 
+SortedArray::SortedArray()
+{}
+
+SortedArray::~SortedArray()
+{}
+
 void SortedArray::AddNumber(int num)
 {
 	numbers_.push_back(num);
