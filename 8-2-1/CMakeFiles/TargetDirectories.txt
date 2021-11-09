@@ -1,0 +1,3 @@
+/home/coollooc/2021-2_ITE1015_2021039861/8-2-1/CMakeFiles/rebuild_cache.dir
+/home/coollooc/2021-2_ITE1015_2021039861/8-2-1/CMakeFiles/draw_shape.dir
+/home/coollooc/2021-2_ITE1015_2021039861/8-2-1/CMakeFiles/edit_cache.dir
