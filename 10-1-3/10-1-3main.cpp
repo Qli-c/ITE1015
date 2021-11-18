@@ -12,12 +12,14 @@ class B
 class C : public B
 {
 	public:
+		virtual ~C() {}
 		void test_C() { std::cout << "C::test_C()" << std::endl; }
 };
 
 class D : public B
 {
 	public:
+		virtual ~D() {}
 		void test_D() { std::cout << "D::test_D()" << std::endl; }
 };
 
