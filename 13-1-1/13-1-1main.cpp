@@ -20,6 +20,7 @@ class A
 			cout << "ID=" << n_ID << ": destroyed\n";
 			//implement something here
 			delete[] data;
+			data = NULL;
 		}
 	private:
 		int* data = NULL;
